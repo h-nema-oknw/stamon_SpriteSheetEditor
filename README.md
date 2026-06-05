@@ -1,22 +1,22 @@
-# CODING AGENTS: READ THIS FIRST
+# コーディングエージェントへ: まずこれを読んでください
 
-This is a **handoff bundle** from Claude Design (claude.ai/design).
+これは Claude Design (claude.ai/design) からの**引き継ぎバンドル**です。
 
-A user mocked up designs in HTML/CSS/JS using an AI design tool, then exported this bundle so a coding agent can implement the designs for real.
+ユーザーが AI デザインツールを使って HTML/CSS/JS でデザインをモックアップし、コーディングエージェントが実際に実装できるようにバンドルをエクスポートしました。
 
-## What you should do — IMPORTANT
+## やるべきこと — 重要
 
-**Read `stamon/project/index.html` in full.** The user had this file open when they triggered the handoff, so it's almost certainly the primary design they want built. Read it top to bottom — don't skim. Then **follow its imports**: open every file it pulls in (shared components, CSS, scripts) so you understand how the pieces fit together before you start implementing.
+**`stamon/project/index.html` を最初から最後まで読んでください。** ユーザーが引き継ぎをトリガーした時点でこのファイルを開いていたため、これが実装対象のメインデザインである可能性が非常に高いです。飛ばし読みせず、最初から最後まで読んでください。次に**インポートをたどってください**: 読み込まれるすべてのファイル（共有コンポーネント、CSS、スクリプト）を開き、実装を始める前に各パーツがどう組み合わさっているかを把握してください。
 
-**If anything is ambiguous, ask the user to confirm before you start implementing.** It's much cheaper to clarify scope up front than to build the wrong thing.
+**曖昧な点があれば、実装を始める前にユーザーに確認してください。** 間違ったものを作るよりも、最初にスコープを明確にする方がずっとコストが低いです。
 
-## About the design files
+## デザインファイルについて
 
-The design medium is **HTML/CSS/JS** — these are prototypes, not production code. Your job is to **recreate them pixel-perfectly** in whatever technology makes sense for the target codebase (React, Vue, native, whatever fits). Match the visual output; don't copy the prototype's internal structure unless it happens to fit.
+デザインの媒体は **HTML/CSS/JS** です — これらはプロトタイプであり、本番コードではありません。あなたの仕事は、対象コードベースに合った技術（React、Vue、ネイティブなど）で**ピクセル単位で忠実に再現する**ことです。視覚的な出力を一致させてください。プロトタイプの内部構造がたまたまフィットする場合を除き、それをそのままコピーしないでください。
 
-**Don't render these files in a browser or take screenshots unless the user asks you to.** Everything you need — dimensions, colors, layout rules — is spelled out in the source. Read the HTML and CSS directly; a screenshot won't tell you anything they don't.
+**ユーザーから指示がない限り、ブラウザでこれらのファイルをレンダリングしたりスクリーンショットを撮ったりしないでください。** 必要な情報（寸法、色、レイアウトルール）はすべてソースに記載されています。HTML と CSS を直接読んでください。スクリーンショットからは追加情報は得られません。
 
-## Bundle contents
+## バンドルの内容
 
-- `stamon/README.md` — this file
-- `stamon/project/` — the `STAMON スプライトシートエディタ` project files (HTML prototypes, assets, components)
+- `stamon/README.md` — このファイル
+- `stamon/project/` — `STAMON スプライトシートエディタ` プロジェクトのファイル群（HTML プロトタイプ、アセット、コンポーネント）
